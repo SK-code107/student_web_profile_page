@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: black;
+            color: gold;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 3px solid gold;
+        }
+
+        nav a {
+            color: gold;
+            text-decoration: none;
+            margin: 15px;
+            display: inline;
+            font-size: 17px;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        #profile {
+            background-color: #222222;
+            width: 70%;
+            height: auto;
+            padding: 25px;
+            border: 2px solid gold;
+            margin: 30px auto;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+        .profile-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid gold;
+            display: block;
+            margin: auto;
+            object-fit: cover;
+        }
+
+        h2 {
+            color: gold;
+        }
+
+        .name {
+            color: gold;
+            font-size: 28px;
+        }
+
+        .course {
+            color: #f5d76e;
+            display: inline-block;
+            padding: 8px;
+            border: 1px solid gold;
+            border-radius: 5px;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .details {
+            background-color: #2b2b2b;
+            padding: 20px;
+            margin: 20px auto;
+            border: 1px solid gold;
+            border-radius: 10px;
+            text-align: left;
+        }
+
+        li {
+            padding: 7px;
+        }
+
+        footer {
+            background-color: black;
+            color: gold;
+            text-align: center;
+            padding: 15px;
+            border-top: 2px solid gold;
+        }
+
+        .highlight {
+            color: gold;
+            display: inline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Profile</h1>
+
+        <nav>
+            <a href="#profile">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#goals">Career Goals</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="profile">
+
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400"
+                 alt="Student Profile Image"
+                 width="150"
+                 height="150"
+                 title="Student Image"
+                 class="profile-image">
+
+            <h2 class="name">Saniya Kaintura</h2>
+
+            <p class="course">
+                BCA - Artificial Intelligence and Data Science
+            </p>
+
+            <p class="description">
+                Hello! I am a first-year BCA student at
+                KR Mangalam University. I am interested in
+                technology, programming, web development
+                and artificial intelligence. I enjoy learning
+                new skills and improving my technical knowledge.
+            </p>
+
+        </section>
+
+        <section class="details" id="skills">
+
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>Python Programming</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Communication Skills</li>
+            </ul>
+
+        </section>
+
+        <section class="details" id="goals">
+
+            <h2>My Career / Learning Goals</h2>
+
+            <ol>
+                <li>Improve my programming skills.</li>
+                <li>Learn advanced Python programming.</li>
+                <li>Develop projects using HTML and CSS.</li>
+                <li>Learn Artificial Intelligence and Data Science.</li>
+                <li>Build a successful career in technology.</li>
+            </ol>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Saniya | Student Profile</p>
+    </footer>
+
+</body>
+</html>
